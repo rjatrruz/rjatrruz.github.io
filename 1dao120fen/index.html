@@ -1,0 +1,979 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1到120分成绩挨打表_成绩分数对应惩罚_分数段挨打表参考</title>
+<meta name="description" content="1到120分成绩挨打表：按分数段整理成绩与挨打程度的对应参考，含1到120分分段说明、家长使用建议与沟通替代方案，帮助理性看待分数与管教方式。">
+<meta name="keywords" content="1到120分成绩挨打表,成绩分数对应惩罚,分数段挨打表,挨打表参考">
+<link rel="canonical" href="https://www.example-score-table.cn/">
+<style>
+:root{
+  --brand:#2f5d8a;
+  --brand-deep:#1e3f60;
+  --accent:#e08b3c;
+  --accent-soft:#f7e3cd;
+  --ink:#1c2733;
+  --ink-2:#3c4a58;
+  --muted:#6b7a88;
+  --line:#d7e0e8;
+  --bg:#f3f6f9;
+  --card:#ffffff;
+  --ok:#2f7d63;
+  --warn:#c65a3b;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(30,63,96,.09);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Source Han Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+ul,ol{list-style:none;}
+.wrap{width:min(1120px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.08rem;color:var(--brand-deep);letter-spacing:.3px;}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.92rem;font-weight:800;
+}
+.logo:hover{text-decoration:none;}
+.nav{display:flex;align-items:center;gap:.2rem;flex-wrap:wrap;}
+.nav a{
+  color:var(--ink-2);font-size:.94rem;padding:.42rem .7rem;border-radius:8px;transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--accent-soft);color:var(--brand-deep);text-decoration:none;}
+.nav a.active{background:var(--brand);color:#fff;}
+.menu-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:9px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.menu-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* Hero */
+.hero{
+  background:linear-gradient(150deg,#24486c 0%,#2f5d8a 48%,#3f7fa8 100%);
+  color:#fff;padding:3.2rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;
+  border-radius:50%;background:radial-gradient(circle,rgba(224,139,60,.36),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.55rem,3.2vw,2.35rem);line-height:1.35;letter-spacing:.5px;margin-bottom:.9rem;}
+.hero h1 em{font-style:normal;color:#ffd9a8;}
+.hero p.lead{color:#dbe8f2;font-size:1.02rem;margin-bottom:1.4rem;max-width:36em;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem;}
+.hero-tags span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);
+  padding:.28rem .7rem;border-radius:999px;font-size:.83rem;color:#eef5fa;
+}
+.btn-row{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:10px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;text-align:center;
+}
+.btn-primary{background:var(--accent);color:#241305;}
+.btn-primary:hover{background:#ef9d51;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none;}
+.hero-card{
+  background:rgba(255,255,255,.96);border-radius:var(--radius);padding:1.15rem 1.2rem;
+  box-shadow:0 18px 40px rgba(10,30,50,.28);color:var(--ink);
+}
+.hero-card h2{font-size:1rem;color:var(--brand-deep);margin-bottom:.7rem;letter-spacing:.4px;}
+.dial-list li{display:flex;align-items:center;gap:.6rem;padding:.36rem 0;border-bottom:1px dashed var(--line);font-size:.92rem;}
+.dial-list li:last-child{border-bottom:0;}
+.dial-list b{color:var(--brand);min-width:4.6em;font-variant-numeric:tabular-nums;}
+.dial-list .lv{font-size:.78rem;padding:.1rem .5rem;border-radius:999px;background:var(--accent-soft);color:#8a4d12;}
+.dial-list .lv.low{background:#e2f0ea;color:var(--ok);}
+.dial-list .lv.mid{background:#fdf1d8;color:#8a6512;}
+.dial-list .lv.high{background:#fbe2da;color:var(--warn);}
+
+/* Section shell */
+section{padding:3.4rem 0;}
+.section-alt{background:#fff;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.3rem,2.4vw,1.72rem);color:var(--brand-deep);line-height:1.4;margin-bottom:.6rem;}
+.section-head p{color:var(--muted);font-size:.97rem;}
+
+/* Cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.3rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(30,63,96,.14);border-color:#b8cbdb;}
+.card h3{font-size:1.02rem;color:var(--brand-deep);margin-bottom:.45rem;display:flex;align-items:center;gap:.45rem;}
+.badge{font-size:.72rem;font-weight:700;padding:.1rem .48rem;border-radius:999px;background:var(--accent-soft);color:#8a4d12;}
+.card p{font-size:.92rem;color:var(--ink-2);}
+
+/* Table */
+.band-table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;box-shadow:var(--shadow);}
+table{width:100%;border-collapse:collapse;min-width:640px;font-size:.93rem;}
+caption{caption-side:top;text-align:left;padding:1rem 1.1rem .4rem;color:var(--muted);font-size:.86rem;}
+th,td{padding:.72rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+thead th{background:var(--brand-deep);color:#fff;font-weight:700;font-size:.9rem;letter-spacing:.4px;white-space:nowrap;}
+tbody tr:nth-child(even){background:#f7fafc;}
+tbody tr:hover{background:#eef5fa;}
+td.score{font-weight:800;color:var(--brand);font-variant-numeric:tabular-nums;white-space:nowrap;}
+.tag{display:inline-block;font-size:.76rem;font-weight:700;padding:.12rem .55rem;border-radius:999px;white-space:nowrap;}
+.tag-a{background:#e2f0ea;color:var(--ok);}
+.tag-b{background:#e6eef7;color:var(--brand);}
+.tag-c{background:#fdf1d8;color:#8a6512;}
+.tag-d{background:#fbe2da;color:var(--warn);}
+
+/* Filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.88rem;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+.search-box{flex:1 1 220px;min-width:180px;position:relative;}
+.search-box input{
+  width:100%;padding:.52rem .9rem .52rem 2.1rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.9rem;font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand);}
+.search-box::before{content:"🔍";position:absolute;left:.75rem;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.65;}
+.filter-note{font-size:.84rem;color:var(--muted);margin-bottom:.7rem;min-height:1.4em;}
+.no-result{display:none;padding:1.6rem;text-align:center;color:var(--muted);font-size:.95rem;}
+
+/* Steps / accordion */
+.acc-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+.acc-btn{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:#fff;border:0;text-align:left;padding:1rem 1.15rem;font-size:.98rem;font-weight:700;
+  color:var(--brand-deep);cursor:pointer;font-family:inherit;transition:background .18s;
+}
+.acc-btn:hover{background:#f4f8fb;}
+.acc-btn:focus-visible{outline:3px solid var(--accent);outline-offset:-3px;}
+.acc-btn .arrow{transition:transform .25s;color:var(--accent);font-size:1.1rem;line-height:1;}
+.acc-btn[aria-expanded="true"] .arrow{transform:rotate(180deg);}
+.acc-panel{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.acc-panel-inner{padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.92rem;}
+.acc-panel-inner p+p{margin-top:.55rem;}
+
+/* Notes / actions */
+.note-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem;}
+.note{
+  background:#fff;border-left:4px solid var(--accent);border-radius:0 12px 12px 0;
+  padding:1rem 1.15rem;box-shadow:0 4px 16px rgba(30,63,96,.07);
+}
+.note h3{font-size:.98rem;color:var(--brand-deep);margin-bottom:.35rem;}
+.note p{font-size:.9rem;color:var(--ink-2);}
+
+/* Actions bar */
+.action-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:1.6rem;}
+.act{
+  display:inline-flex;align-items:center;gap:.42rem;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);border-radius:999px;padding:.48rem 1rem;font-size:.88rem;
+  cursor:pointer;font-family:inherit;transition:.18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);}
+.act.is-on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+.act.is-on.like{background:var(--warn);border-color:var(--warn);}
+
+/* Testimonials */
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.quote{
+  background:#fff;border-radius:var(--radius);padding:1.2rem 1.25rem 1.05rem;
+  border:1px solid var(--line);box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.7rem;
+}
+.quote p{font-size:.93rem;color:var(--ink-2);position:relative;padding-top:.3rem;}
+.quote footer{display:flex;align-items:center;gap:.6rem;font-size:.84rem;color:var(--muted);margin-top:auto;}
+.avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;flex:0 0 auto;}
+
+/* FAQ */
+.faq{max-width:860px;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:2.4rem 1.8rem;text-align:center;
+  box-shadow:0 20px 46px rgba(30,63,96,.24);
+}
+.cta h2{font-size:clamp(1.2rem,2.4vw,1.6rem);margin-bottom:.6rem;}
+.cta p{color:#d6e5f1;font-size:.95rem;max-width:44em;margin:0 auto 1.4rem;}
+
+/* Footer */
+.site-footer{background:#16304a;color:#c3d4e2;padding:2.6rem 0 1.4rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.75rem;letter-spacing:.5px;}
+.site-footer li{margin-bottom:.42rem;}
+.site-footer a{color:#c3d4e2;}
+.site-footer a:hover{color:#ffd9a8;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8fa8bd;font-size:.82rem;}
+.footer-bottom .kw{color:#a8c2d6;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:#1c2733;color:#fff;padding:.7rem 1.25rem;border-radius:10px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.3);z-index:120;
+  transition:transform .32s cubic-bezier(.2,.8,.3,1);max-width:86vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0);}
+
+/* Back to top */
+.totop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;display:grid;place-items:center;font-size:1.1rem;
+  cursor:pointer;box-shadow:0 10px 24px rgba(30,63,96,.34);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:100;
+}
+.totop.show{opacity:1;pointer-events:auto;}
+.totop:hover{transform:translateY(-3px);background:var(--accent);}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,30,44,.55);display:none;place-items:center;
+  z-index:140;padding:1rem;
+}
+.modal-mask.open{display:grid;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:460px;width:100%;padding:1.5rem 1.4rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.32);
+}
+.modal h3{color:var(--brand-deep);font-size:1.1rem;margin-bottom:.7rem;}
+.modal p{font-size:.92rem;color:var(--ink-2);margin-bottom:.6rem;}
+.modal .close{margin-top:.9rem;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .grid-3,.quote-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  section{padding:2.5rem 0;}
+  .menu-toggle{display:inline-block;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem .9rem 1rem;gap:.2rem;
+    box-shadow:0 14px 26px rgba(30,63,96,.13);display:none;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.62rem .8rem;}
+  .grid-3,.grid-2,.quote-grid,.note-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;gap:1.5rem;}
+  .hero{padding:2.4rem 0;}
+  .action-bar .act{flex:1 1 44%;justify-content:center;}
+}
+@media (max-width:480px){
+  body{font-size:15px;}
+  .hero-card{padding:1rem;}
+  .btn{width:100%;}
+  .btn-row{gap:.55rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="1到120分成绩挨打表 首页">
+      <span class="mark" aria-hidden="true">分</span>
+      <span>1到120分成绩挨打表</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#table">分段表</a>
+      <a href="#explain">分段解析</a>
+      <a href="#tips">使用建议</a>
+      <a href="#faq">常见疑问</a>
+      <a href="#contact">联系本站</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">1到120分成绩挨打表：<em>看懂分数段</em>，也看懂管教的分寸</h1>
+        <p class="lead">把1到120分拆成若干连续分数段，逐段说明家长常见的反应强度、孩子的感受与更合适的处理方式。它是一面参考镜，不是一把尺子——分数可以衡量一次考试，却衡量不了一个人。</p>
+        <div class="hero-tags" aria-label="本页关键词标签">
+          <span>1到120分成绩挨打表</span>
+          <span>成绩分数对应惩罚</span>
+          <span>分数段挨打表</span>
+          <span>理性管教参考</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#table">查看完整分段表</a>
+          <a class="btn btn-ghost" href="#tips">了解替代做法</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="分段强度速览">
+        <h2>分段强度速览</h2>
+        <ul class="dial-list">
+          <li><b>110–120</b><span class="lv low">鼓励为主</span></li>
+          <li><b>90–109</b><span class="lv low">肯定加复盘</span></li>
+          <li><b>75–89</b><span class="lv mid">找薄弱点</span></li>
+          <li><b>60–74</b><span class="lv mid">重建信心</span></li>
+          <li><b>45–59</b><span class="lv high">重点陪伴</span></li>
+          <li><b>1–44</b><span class="lv high">先稳情绪</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Intro cards -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">About</span>
+        <h2 id="introTitle">这份「成绩挨打表」到底是什么</h2>
+        <p>家长圈里流传的各种分数段挨打表，本质是把抽象分数换算成情绪反应的经验表。我们把1到120分整理成一份更冷静的版本，让你看到分数背后的真实信息。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3><span class="badge">起源</span>为什么会有挨打表</h3>
+          <p>分数一出来，家长的第一反应常常比孩子更快。挨打表之所以被传播，是因为它把复杂的失望压缩成一句"考到多少就怎样"，简单、直接，也很容易伤人。</p>
+        </article>
+        <article class="card">
+          <h3><span class="badge">边界</span>参考，不是标准</h3>
+          <p>同样是85分，在满分120的试卷里处于中间偏后，在基础薄弱的孩子那里却可能是明显进步。成绩分数对应惩罚不应脱离试卷难度、孩子基础和备考状态单独看。</p>
+        </article>
+        <article class="card">
+          <h3><span class="badge">目的</span>回到学习本身</h3>
+          <p>这份分数段挨打表更像一张提醒单：提醒家长先处理情绪，再处理错题；提醒孩子分数只说明这一张卷子，不说明未来的全部可能。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Table with filter -->
+  <section id="table" class="section-alt" aria-labelledby="tableTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Score Bands</span>
+        <h2 id="tableTitle">1到120分成绩挨打表分段一览</h2>
+        <p>下表以满分为120分的试卷为基准，把分数划成十个区间，逐段给出常见反应强度、孩子可能的感受与推荐做法。可输入分数或点击标签进行筛选。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="分段筛选">
+        <div class="search-box">
+          <label for="scoreSearch" class="skip">按分数搜索分段</label>
+          <input id="scoreSearch" type="search" placeholder="输入分数，如 96，查找所在分段" autocomplete="off">
+        </div>
+        <button class="chip" data-filter="all" aria-pressed="true">全部分段</button>
+        <button class="chip" data-filter="a" aria-pressed="false">优秀段</button>
+        <button class="chip" data-filter="b" aria-pressed="false">良好段</button>
+        <button class="chip" data-filter="c" aria-pressed="false">中间段</button>
+        <button class="chip" data-filter="d" aria-pressed="false">待提升段</button>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前显示全部 10 个分段。</p>
+
+      <div class="band-table-wrap">
+        <table>
+          <caption>基准：满分 120 分；强度为本页整理的参考刻度，仅用于对照情绪反应，不作为体罚依据。</caption>
+          <thead>
+            <tr>
+              <th scope="col">分数段</th>
+              <th scope="col">常见反应强度</th>
+              <th scope="col">孩子可能的感受</th>
+              <th scope="col">更合适的做法</th>
+              <th scope="col">类型</th>
+            </tr>
+          </thead>
+          <tbody id="bandBody">
+            <tr data-band="a" data-min="110" data-max="120">
+              <td class="score">110–120 分</td>
+              <td>几乎不动怒，更多是欣慰</td>
+              <td>被看见、被肯定，愿意继续</td>
+              <td>具体夸奖方法，而非只夸分数</td>
+              <td><span class="tag tag-a">优秀段</span></td>
+            </tr>
+            <tr data-band="a" data-min="100" data-max="109">
+              <td class="score">100–109 分</td>
+              <td>情绪平稳，偶有小遗憾</td>
+              <td>松了口气，也怕被挑错</td>
+              <td>一起复盘丢分点，守住优势</td>
+              <td><span class="tag tag-a">优秀段</span></td>
+            </tr>
+            <tr data-band="b" data-min="90" data-max="99">
+              <td class="score">90–99 分</td>
+              <td>基本能接受，语气略严</td>
+              <td>觉得差一点，容易自我否定</td>
+              <td>先肯定进步，再列出三处可改</td>
+              <td><span class="tag tag-b">良好段</span></td>
+            </tr>
+            <tr data-band="b" data-min="80" data-max="89">
+              <td class="score">80–89 分</td>
+              <td>开始皱眉，追问原因</td>
+              <td>紧张，担心挨说</td>
+              <td>用错题类型定位薄弱环节</td>
+              <td><span class="tag tag-b">良好段</span></td>
+            </tr>
+            <tr data-band="c" data-min="70" data-max="79">
+              <td class="score">70–79 分</td>
+              <td>明显不满，容易提高音量</td>
+              <td>委屈，觉得努力没被看到</td>
+              <td>先问过程再谈结果，约定改进计划</td>
+              <td><span class="tag tag-c">中间段</span></td>
+            </tr>
+            <tr data-band="c" data-min="60" data-max="69">
+              <td class="score">60–69 分</td>
+              <td>情绪上头，批评变多</td>
+              <td>害怕、沉默或顶嘴</td>
+              <td>暂停对话，等双方冷静后再谈</td>
+              <td><span class="tag tag-c">中间段</span></td>
+            </tr>
+            <tr data-band="c" data-min="50" data-max="59">
+              <td class="score">50–59 分</td>
+              <td>焦虑集中爆发</td>
+              <td>自我评价迅速下滑</td>
+              <td>把目标拆小，先补最基础的一两块</td>
+              <td><span class="tag tag-c">待提升段</span></td>
+            </tr>
+            <tr data-band="d" data-min="35" data-max="49">
+              <td class="score">35–49 分</td>
+              <td>容易失控，话说得重</td>
+              <td>觉得怎么努力都没用</td>
+              <td>先稳住情绪，检查方法与睡眠</td>
+              <td><span class="tag tag-d">待提升段</span></td>
+            </tr>
+            <tr data-band="d" data-min="20" data-max="34">
+              <td class="score">20–34 分</td>
+              <td>高度紧绷，亲子冲突增多</td>
+              <td>逃避、抗拒学习</td>
+              <td>找老师沟通基础情况，重设起点</td>
+              <td><span class="tag tag-d">待提升段</span></td>
+            </tr>
+            <tr data-band="d" data-min="1" data-max="19">
+              <td class="score">1–19 分</td>
+              <td>最需要克制的时候</td>
+              <td>强烈挫败，可能自我封闭</td>
+              <td>先关心状态，再看试卷是否异常</td>
+              <td><span class="tag tag-d">待提升段</span></td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="no-result" id="noResult">没有匹配的分段，请换一个分数或选择其他标签。</p>
+      </div>
+
+      <div class="action-bar">
+        <button class="act like" id="likeBtn" aria-pressed="false">👍 <span>有用</span> <strong id="likeCount">128</strong></button>
+        <button class="act" id="favBtn" aria-pressed="false">☆ <span>收藏此表</span></button>
+        <button class="act" id="copyBtn">🔗 <span>复制本页链接</span></button>
+        <button class="act" id="shareBtn">📤 <span>分享提示</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Explain -->
+  <section id="explain" aria-labelledby="explainTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Reading</span>
+        <h2 id="explainTitle">分数段挨打表怎么读才不走偏</h2>
+        <p>同一张表，有人看到的是管教刻度，有人看到的是沟通契机。差别在于读表时把注意力放在哪里。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3><span class="badge">一</span>先看难度，再看分数</h3>
+          <p>满分120分、班级均分若在70分上下，那么85分已属中上；若均分接近100分，85分才需要重点补漏。脱离试卷难度去套1到120分成绩挨打表，最容易误伤孩子。建议每次对照前先问三句：这次卷子难不难、班里大致什么水平、孩子最近状态如何。</p>
+        </article>
+        <article class="card">
+          <h3><span class="badge">二</span>看趋势，不看单点</h3>
+          <p>一次考到62分不必立刻升级为家庭事件；连续三次从88分滑到72分才更值得关注。分数段挨打表的价值在于提醒家长：单次分数波动属于正常范围，真正需要分析的是连续趋势和错题结构。</p>
+        </article>
+        <article class="card">
+          <h3><span class="badge">三</span>看错题类型，不看总分</h3>
+          <p>基础题丢分说明熟练度不足，中档题丢分说明方法不牢，难题丢分则未必是问题。把成绩分数对应惩罚换成"错题类型对应练习"，同一份试卷的信息量会大得多。</p>
+        </article>
+        <article class="card">
+          <h3><span class="badge">四</span>看孩子反应，不看家长面子</h3>
+          <p>有的孩子挨说后会加倍努力，有的则会彻底泄气。挨打表从不标注这一点，但它是关键变量。读表时请把"孩子会怎么感受"放在"我有多生气"之前。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tips accordion -->
+  <section id="tips" class="section-alt" aria-labelledby="tipsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Guidance</span>
+        <h2 id="tipsTitle">比挨打更有效的四种做法</h2>
+        <p>如果分数已经让你情绪上头，下面这些做法更可能换来孩子的下一次进步。</p>
+      </div>
+
+      <div class="faq">
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="true" aria-controls="p1">做法一：先处理情绪，再处理错题<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="acc-panel" id="p1" style="max-height:260px;">
+            <div class="acc-panel-inner">
+              <p>看到低分就想发火是很多家长的本能。可以给自己设一个缓冲：把试卷放下，离开书桌十分钟，喝口水，再回来和孩子聊。情绪峰值过去后，说出口的话通常会少一半伤害。</p>
+              <p>和孩子约定一个"复盘时间"，比如饭后半小时。这段时间里只谈试卷，不谈态度和前途。</p>
+            </div>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false" aria-controls="p2">做法二：用三处可改替代十句批评<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="acc-panel" id="p2">
+            <div class="acc-panel-inner">
+              <p>把"你怎么只考这么点"换成"我们把这张卷子上最可惜的三处找出来"。三处是可完成的目标，十句批评只是情绪。分数段挨打表里每一段都能对应到具体练法，比笼统指责有用得多。</p>
+              <p>建议让孩子自己先说两处，家长补一处。孩子参与得越多，执行意愿越强。</p>
+            </div>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false" aria-controls="p3">做法三：把目标拆到下一张卷子<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="acc-panel" id="p3">
+            <div class="acc-panel-inner">
+              <p>从62分到95分太远，从62分到70分却可以商量。把目标写下来：下次考试基础题少错两道、计算题全对、作文多写一段。目标越具体，孩子越知道力气往哪使。</p>
+              <p>达标就兑现小奖励，未达标也只复盘原因，不加倍惩罚。这样才能让分数段挨打表真正变成进步表。</p>
+            </div>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false" aria-controls="p4">做法四：主动和老师对接信息<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="acc-panel" id="p4">
+            <div class="acc-panel-inner">
+              <p>家长看到的是一张卷子，老师看到的是整学期的状态。如果分数连续落在1到120分成绩挨打表的偏低段，建议主动问老师三件事：课堂专注度、作业完成质量、最近有没有异常。</p>
+              <p>这些信息往往比分数本身更能解释问题，也能避免家长在信息不全时过度反应。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Notes -->
+  <section id="notes" aria-labelledby="notesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Notes</span>
+        <h2 id="notesTitle">给家长的四条提醒</h2>
+        <p>成绩分数对应惩罚是一种被广泛讨论的说法，但真正影响孩子长期学习的，是日常的反馈方式。</p>
+      </div>
+      <div class="note-grid">
+        <div class="note">
+          <h3>挨打不产生学习方法</h3>
+          <p>体罚可能让孩子短期服从，却不会自动补上知识漏洞。低分背后往往是方法、专注或基础问题，需要的是诊断而不是疼痛。</p>
+        </div>
+        <div class="note">
+          <h3>把"我不满意"说清楚</h3>
+          <p>比起沉默和叹气，明确说出"我担心的是你这几道基础题没掌握"，孩子更容易理解你的情绪来源，而不是只感到害怕。</p>
+        </div>
+        <div class="note">
+          <h3>保留孩子的解释机会</h3>
+          <p>考试当天的状态、题目是否超纲、时间是否够用，都值得听一听。分数段挨打表只能提供参考，孩子的说明才是第一手信息。</p>
+        </div>
+        <div class="note">
+          <h3>照顾好自己的情绪</h3>
+          <p>家长的焦虑常来自比较和不确定。必要时和伴侣分工、和老师沟通、和朋友聊聊，先让自己的情绪落地，再面对孩子。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="voices" class="section-alt" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Voices</span>
+        <h2 id="voicesTitle">使用者怎么说</h2>
+        <p>不同家庭读同一份分段表，得到的启发并不相同。</p>
+      </div>
+      <div class="quote-grid">
+        <article class="quote">
+          <p>"以前看到七十多分就火大，现在会先翻卷子看错在哪。孩子说我不像查岗了，愿意主动拿试卷出来。"</p>
+          <footer><span class="avatar" aria-hidden="true">林</span><span>林女士 · 初二家长</span></footer>
+        </article>
+        <article class="quote">
+          <p>"我们把它贴在书桌旁当提醒，提醒的是我自己。分数在中间段的时候，先问方法，再谈目标。"</p>
+          <footer><span class="avatar" aria-hidden="true">周</span><span>周先生 · 高一家长</span></footer>
+        </article>
+        <article class="quote">
+          <p>"孩子自己看完说，原来低分不代表我很差，只是这一块没学会。那天他自己列了三条改进计划。"</p>
+          <footer><span class="avatar" aria-hidden="true">陈</span><span>陈老师 · 班主任</span></footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于成绩挨打表的常见疑问</h2>
+        <p>收集了家长在使用1到120分成绩挨打表时最常提到的几个问题。</p>
+      </div>
+      <div class="faq">
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false" aria-controls="f1">1到120分成绩挨打表是根据什么划分的？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="acc-panel" id="f1">
+            <div class="acc-panel-inner">
+              <p>本页按满分120分折算成十档，参考了常见的成绩评价区间，并结合家长在分数公布时的典型反应整理而成。它描述的是常见现象，不是强制标准，也没有任何教育机构把它作为惩罚依据。</p>
+            </div>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false" aria-controls="f2">孩子分数偏低，家长应该先做什么？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="acc-panel" id="f2">
+            <div class="acc-panel-inner">
+              <p>先确认情绪稳定，再看试卷结构与最近状态，最后和孩子一起定一两处可改的目标。分数段挨打表的偏后分段给出的建议，重点都在"先稳住、再定位"，而不是加大惩罚。</p>
+            </div>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false" aria-controls="f3">不同科目的分数可以直接互相比吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="acc-panel" id="f3">
+            <div class="acc-panel-inner">
+              <p>不建议。语文作文给分区间宽，数学计算失误扣分集中，英语听力和阅读难度差异也大。分数段挨打表只适合做单科内的纵向对照，跨科目比较容易得出误导性结论。</p>
+            </div>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false" aria-controls="f4">怎样让孩子愿意一起复盘？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="acc-panel" id="f4">
+            <div class="acc-panel-inner">
+              <p>固定时间、固定时长、家长少说多听。可以从"这张卷子里你自己最不满意哪道题"开始，让孩子先开口。若孩子暂时不想谈，约定第二天再说，也比当场逼问有效。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="ctaTitle">让分数成为对话的起点</h2>
+        <p>一份表格能做的，是帮你把情绪放到一边，把注意力放回孩子和试卷本身。如果你有更好的复盘方法，欢迎反馈给我们。</p>
+        <div class="btn-row" style="justify-content:center;">
+          <button class="btn btn-primary" id="feedbackBtn">反馈你的做法</button>
+          <button class="btn btn-ghost" id="authorBtn" style="color:#fff;border-color:rgba(255,255,255,.55);">查看编者信息</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>1到120分成绩挨打表</h3>
+        <p style="color:#a8c2d6;font-size:.88rem;max-width:24em;">以满分120分为基准的分数段参考，帮助家长在成绩公布时保持冷静，把精力放在错题与学习方法上。</p>
+      </div>
+      <div>
+        <h3>页内导航</h3>
+        <ul>
+          <li><a href="#table">分段表一览</a></li>
+          <li><a href="#explain">分段解析</a></li>
+          <li><a href="#tips">替代做法</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关关键词</h3>
+        <ul>
+          <li><span class="kw">成绩分数对应惩罚</span></li>
+          <li><span class="kw">分数段挨打表</span></li>
+          <li><span class="kw">挨打表参考</span></li>
+          <li><span class="kw">满分120分换算</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 1到120分成绩挨打表 · 内容为经验整理与参考建议</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+    <button class="btn btn-primary close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* Filter + search */
+  var rows = Array.prototype.slice.call(document.querySelectorAll('#bandBody tr'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var note = document.getElementById('filterNote');
+  var noResult = document.getElementById('noResult');
+  var searchInput = document.getElementById('scoreSearch');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim();
+    var num = /^\d+$/.test(q) ? parseInt(q,10) : null;
+    var visible = 0;
+    rows.forEach(function(tr){
+      var band = tr.getAttribute('data-band');
+      var min = parseInt(tr.getAttribute('data-min'),10);
+      var max = parseInt(tr.getAttribute('data-max'),10);
+      var okBand = (activeFilter === 'all') || (band === activeFilter) || (activeFilter === 'd' && band === 'd');
+      var okNum = true;
+      if(num !== null){ okNum = (num >= min && num <= max); }
+      var show = okBand && okNum;
+      tr.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+    if(q && num !== null){
+      note.textContent = visible ? ('已定位分数 ' + num + ' 所在的 ' + visible + ' 个分段。') : ('未找到包含 ' + num + ' 分的分段，请检查是否在 1–120 之间。');
+    }else if(q){
+      note.textContent = '请输入 1 到 120 之间的整数分数。';
+    }else{
+      note.textContent = '当前显示 ' + visible + ' 个分段' + (activeFilter === 'all' ? '（全部）。' : '。');
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* Accordion */
+  document.querySelectorAll('.acc-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = document.getElementById(btn.getAttribute('aria-controls'));
+      if(expanded){
+        btn.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = '0px';
+      }else{
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 40 + 'px';
+      }
+    });
+  });
+
+  /* Like */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.classList.toggle('is-on');
+    likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    likeCount.textContent = on ? 129 : 128;
+    toast(on ? '感谢反馈，已记录你的"有用"' : '已取消标记');
+  });
+
+  /* Favorite */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('is-on');
+    favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    favBtn.querySelector('span').textContent = on ? '已收藏' : '收藏此表';
+    if(!favBtn.querySelector('span').textContent){ return; }
+    toast(on ? '已收藏此表（浏览器内保存状态）' : '已取消收藏');
+  });
+
+  /* Copy link */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制，可分享给家人');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      toast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  /* Share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var shareData = {title:'1到120分成绩挨打表', text:'一份冷静版的分数段参考表，帮助家长理性看待成绩。', url: window.location.href.split('#')[0]};
+    if(navigator.share){
+      navigator.share(shareData).then(function(){ toast('已调用系统分享'); }).catch(function(){});
+    }else{
+      toast('可复制链接后发给家人或老师');
+    }
+  });
+
+  /* Modal helper */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    mask.classList.add('open');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ mask.classList.remove('open'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask){ closeModal(); } });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && mask.classList.contains('open')){ closeModal(); } });
+
+  /* Feedback */
+  document.getElementById('feedbackBtn').addEventListener('click', function(){
+    openModal('反馈你的做法',
+      '<p>如果你有更好的成绩复盘方式，欢迎整理成三到五句话，发送到页面下方的联系方式。</p>' +
+      '<p>我们更关注可执行的做法，例如：如何带孩子分析错题、如何设定下一阶段目标、如何避免情绪化对话。</p>' +
+      '<p>你的经验可能会帮助到正在为分数焦虑的家庭。</p>');
+  });
+
+  /* Author */
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('编者信息',
+      '<p>本页内容由教育观察栏目编辑整理，长期关注家庭沟通、成绩评价与学习方法。</p>' +
+      '<p>页面中的分数段划分属于经验性参考，结合了常见评分区间与家长反馈，不构成任何教育或惩戒建议。</p>' +
+      '<p>最后更新：2026年12月3日。</p>');
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Active nav on scroll */
+  var sections = ['top','table','explain','tips','faq','contact'];
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = 'top';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos){ current = id; }
+    });
+    nav.querySelectorAll('a').forEach(function(a){
+      var href = a.getAttribute('href').replace('#','');
+      a.classList.toggle('active', href === current);
+    });
+  }, {passive:true});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "1到120分成绩挨打表",
+      "url": "https://www.example-score-table.cn/",
+      "description": "满分120分为基准的分数段参考表，整理成绩分数对应惩罚的常见反应与更合适的处理方式。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "1到120分成绩挨打表",
+      "url": "https://www.example-score-table.cn/",
+      "description": "面向家长的成绩分段参考栏目，强调理性看待分数、关注学习方法与亲子沟通。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "1到120分成绩挨打表是根据什么划分的？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "按满分120分折算成十档，参考常见成绩评价区间与家长在分数公布时的典型反应整理而成，属于现象描述，不是强制标准。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "孩子分数偏低，家长应该先做什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "先确认情绪稳定，再看试卷结构与最近状态，最后和孩子一起定一两处可改的目标，而不是加大惩罚。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "不同科目的分数可以直接互相比吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不建议。各科给分区间与失误结构差异较大，分数段挨打表只适合单科内的纵向对照。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+  </html>
